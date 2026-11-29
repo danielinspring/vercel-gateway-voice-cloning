@@ -1,0 +1,11 @@
+{
+  "name": "vercel-gateway-voice-cloning-scripts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/gateway": "latest",
+    "ai": "latest",
+    "dotenv": "^16.4.0"
+  }
+}

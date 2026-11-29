@@ -1,0 +1,18 @@
+{
+  "slides": [
+    {
+      "slide": 1,
+      "segments": [
+        {
+          "id": "s1_01",
+          "text": "Hi everyone. Today I'll be presenting Revlimid, a molecular glue degrader that breaks the cancer's survival switch instead of just blocking it."
+        },
+        {
+          "id": "terms_test",
+          "text": "Revlimid sits in Cereblon's pocket, gluing IKZF1 and IKZF3 so ubiquitin tags send them to the proteasome to get shredded.",
+          "ttsText": "Revlimid sits in Cereblon's pocket, gluing IKZF1 and IKZF3 so ubiquitin tags send them to the proteasome to get shredded."
+        }
+      ]
+    }
+  ]
+}
